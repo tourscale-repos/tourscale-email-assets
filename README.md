@@ -106,3 +106,18 @@ emails reference it. `zoho-mcp/scripts/email_brands.py` builds every URL from th
 Logos are 480px wide for a ~220px display width, transparent PNG32. Drip photos are 1072px
 wide (2× a 536px column), cropped 3:2, JPEG q78 progressive, metadata stripped — around
 100–140KB each, taken from each brand site's own franchise photography.
+
+## Tyger portal brands
+
+Tyger's franchisee portal shows a project's brand logo on its dark navy header, at 32px tall
+(24px on a phone). Settings → Playbooks → Portal brands points each brand at one of these, so
+moving or deleting one breaks that brand's portal header. Same format as above: 480px wide,
+transparent PNG32.
+
+| File | Brand |
+|---|---|
+| `brands/pedal-pub/logo-horizontal-on-navy.png` | Pedal Pub (cream wordmark, gold and navy gear; the kit's Horizontal Logo, On Navy) |
+| `brands/paddle-pub/logo-horizontal-email-light.png` | Paddle Pub |
+| `brands/trolley-pub/logo-horizontal-email-light.png` | Trolley Pub |
+| `brands/tiki-pub/logo-horizontal-white.png` | Tiki Pub |
+| `brands/cruisin-tikis/email/logo-horizontal-email.png` | Cruisin' Tikis |
